@@ -1,0 +1,145 @@
+{
+  "name": "Cyber Violet",
+  "author": "Billy Robens",
+  "dark": true,
+  "editorScheme": "/theme/CyberViolet.xml",
+  "colors": {
+    "bg":            "#08080C",
+    "bgSecondary":   "#11111A",
+    "bgTertiary":    "#161622",
+    "border":        "#2A2A42",
+
+    "violet":        "#A855F7",
+    "violetBright":  "#C084FC",
+    "violetDark":    "#7B2CBF",
+    "cyan":          "#22D3EE",
+    "red":           "#FF5555",
+
+    "text":          "#ECECEC",
+    "textMuted":     "#6B7280",
+
+    "selection":     "#A855F733",
+    "hover":         "#A855F722"
+  },
+  "ui": {
+    "*": {
+      "background": "bg",
+      "foreground": "text"
+    },
+
+    "Panel.background": "bgSecondary",
+    "Panel.foreground": "text",
+
+    "ToolWindow.Header.background": "bgTertiary",
+    "ToolWindow.Header.inactiveBackground": "bgSecondary",
+    "ToolWindow.Header.borderColor": "border",
+
+    "ToolWindow.HeaderTab.hoverBackground": "hover",
+    "ToolWindow.HeaderTab.hoverInactiveBackground": "bgSecondary",
+    "ToolWindow.HeaderTab.underlinedTabBackground": "bgSecondary",
+    "ToolWindow.HeaderTab.underlinedTabInactiveBackground": "bgTertiary",
+    "ToolWindow.HeaderTab.underlineColor": "violet",
+    "ToolWindow.HeaderTab.inactiveUnderlineColor": "violetDark",
+
+    "Editor.background": "bg",
+    "Editor.foreground": "text",
+
+    "EditorTabs.background": "bgSecondary",
+    "EditorTabs.underlinedTabBackground": "bg",
+    "EditorTabs.underlineColor": "violet",
+    "EditorTabs.inactiveUnderlineColor": "violetDark",
+    "EditorTabs.hoverBackground": "hover",
+    "EditorTabs.hoverInactiveBackground": "bgTertiary",
+
+    "DefaultTabs.underlineColor": "violet",
+    "DefaultTabs.inactiveUnderlineColor": "violetDark",
+    "DefaultTabs.underlinedTabBackground": "bgSecondary",
+    "DefaultTabs.hoverBackground": "hover",
+
+    "TabbedPane.background": "bgSecondary",
+    "TabbedPane.foreground": "textMuted",
+    "TabbedPane.contentAreaColor": "bg",
+    "TabbedPane.underlineColor": "violet",
+    "TabbedPane.hoverColor": "hover",
+
+    "Button.background": "bgTertiary",
+    "Button.foreground": "text",
+    "Button.startBackground": "bgTertiary",
+    "Button.endBackground": "bgTertiary",
+    "Button.focusedBorderColor": "violet",
+    "Button.default.startBackground": "violetDark",
+    "Button.default.endBackground": "violet",
+    "Button.default.foreground": "#FFFFFF",
+    "Button.default.focusedBorderColor": "violetBright",
+
+    "ComboBox.background": "bgTertiary",
+    "ComboBox.foreground": "text",
+    "ComboBox.selectionBackground": "violetDark",
+    "ComboBox.selectionForeground": "#FFFFFF",
+    "ComboBox.modifiedItemForeground": "cyan",
+
+    "TextField.background": "bgTertiary",
+    "TextField.foreground": "text",
+    "TextField.caretForeground": "violet",
+    "TextField.selectionBackground": "selection",
+    "TextField.selectionForeground": "text",
+
+    "PopupMenu.background": "bgSecondary",
+    "PopupMenu.foreground": "text",
+    "MenuItem.background": "bgSecondary",
+    "MenuItem.foreground": "text",
+    "MenuItem.selectionBackground": "violetDark",
+    "MenuItem.selectionForeground": "#FFFFFF",
+    "Menu.separatorColor": "border",
+
+    "Tree.background": "bgSecondary",
+    "Tree.foreground": "text",
+    "Tree.selectionBackground": "selection",
+    "Tree.selectionForeground": "text",
+    "Tree.selectionInactiveBackground": "hover",
+    "Tree.modifiedItemForeground": "cyan",
+    "Tree.hoverBackground": "hover",
+
+    "List.background": "bgSecondary",
+    "List.foreground": "text",
+    "List.selectionBackground": "selection",
+    "List.selectionForeground": "text",
+    "List.selectionInactiveBackground": "hover",
+
+    "ScrollBar.trackColor": "bg",
+    "ScrollBar.thumbColor": "border",
+    "ScrollBar.thumbBorderColor": "border",
+    "ScrollBar.hoverThumbColor": "violetDark",
+    "ScrollBar.hoverThumbBorderColor": "violetDark",
+    "ScrollBar.hoverTrackColor": "bg",
+
+    "ScrollBar.Transparent.trackColor": "bg",
+    "ScrollBar.Transparent.thumbColor": "border",
+    "ScrollBar.Transparent.hoverThumbColor": "violetDark",
+
+    "StatusBar.background": "bgTertiary",
+    "StatusBar.borderColor": "border",
+
+    "ToolBar.background": "bgSecondary",
+
+    "Separator.separatorColor": "border",
+    "Borders.color": "border",
+    "Component.borderColor": "border",
+    "Component.focusColor": "violet",
+
+    "Link.activeForeground": "cyan",
+    "Link.hoverForeground": "violetBright",
+    "Link.pressedForeground": "violet",
+    "Link.visitedForeground": "violetDark",
+
+    "Notification.background": "bgSecondary",
+    "Notification.borderColor": "border",
+    "Notification.errorBackground": "#3B1219",
+    "Notification.errorForeground": "red",
+
+    "ProgressBar.background": "bgTertiary",
+    "ProgressBar.foreground": "violet",
+    "ProgressBar.indeterminateStartColor": "violet",
+    "ProgressBar.indeterminateEndColor": "cyan"
+  }
+}

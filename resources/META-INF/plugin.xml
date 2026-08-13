@@ -1,0 +1,60 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
+    <id>com.biirosan.cyberviolet</id>
+    <version>0.1.0</version>
+
+    <!-- Public plugin name should be written in Title Case.
+         Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
+    <name>Cyber Violet</name>
+    <category>UI</category>
+
+    <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
+    <vendor url="https://github.com/BiiroSan">Billy Robens</vendor>
+
+    <idea-version since-build="251"/>
+
+    <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
+         Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
+    <description><![CDATA[
+    <h2>Cyber Violet</h2>
+
+    <p>
+    A cyberpunk-inspired dark theme for IntelliJ IDEA featuring
+    deep obsidian backgrounds, vibrant violet accents and subtle cyan highlights.
+    </p>
+
+    <p>
+    Designed for long coding sessions with elegance, readability and modern aesthetics.
+    </p>
+
+    <h3>Features</h3>
+    <ul>
+        <li>💜 Obsidian dark interface</li>
+        <li>⚡ Neon violet accents</li>
+        <li>🔹 Carefully selected syntax colors</li>
+        <li>🌙 Optimized for long coding sessions</li>
+    </ul>
+    ]]></description>
+
+    <!-- Short summary of new features and bugfixes in the latest plugin version.
+         Displayed on the Plugin Page and IDE Plugin Manager. Simple HTML elements can be included between <![CDATA[  ]]> tags. -->
+    <change-notes><![CDATA[
+    <ul>
+        <li>🎉 Initial release of Cyber Violet.</li>
+        <li>💜 Obsidian dark interface.</li>
+        <li>⚡ Neon violet accents.</li>
+        <li>🛠 Base UI theme.</li>
+    </ul>
+    ]]></change-notes>
+
+    <!-- Product and plugin compatibility requirements.
+         Read more: https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html -->
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider
+                id="com.biirosan.cyberviolet"
+                path="/theme/CyberViolet.theme.json"/>
+    </extensions>
+</idea-plugin>
